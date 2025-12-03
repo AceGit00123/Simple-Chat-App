@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Modern Chat — Portfolio Demo</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+    <header class="app-header">
+        <div class="brand">
+            <div class="avatar" aria-hidden="true">💬</div>
+            <div class="title">
+                <div class="name">Portfolio Chat</div>
+                <div class="subtitle">Live demo • Modern UI</div>
+            </div>
+        </div>
+        <div class="controls" role="toolbar" aria-label="Controls">
+            <button id="themeToggle" aria-label="Toggle theme">🌓</button>
+            <button id="clearBtn" title="Clear chat" aria-label="Clear chat">🧹</button>
+        </div>
+    </header>
+
+    <main class="chat-area">
+        <div id="chatWindow" class="chat-window" role="log" aria-live="polite"></div>
+        <div class="scroll-bottom" id="scrollBottom" title="Scroll to bottom">⬇</div>
+
+        <div class="typing-indicator" id="typingIndicator" aria-hidden="true">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span> typing...
+        </div>
+    </main>
+
+    <footer class="composer">
+        <div class="left-controls">
+            <div class="emoji-wrapper">
+
+                <!-- ⭐ NEW EMOJI TOGGLE BUTTON ⭐ -->
+                <button class="emoji-toggle" aria-label="Emoji Toggle">😊</button>
+
+                <!-- EMOJI PICKER -->
+                <div id="emojiPicker" class="emoji-picker hidden"></div>
+            </div>
+        </div>
+
+        <textarea id="messageInput"
+                  placeholder="Write a message — Enter to send, Shift+Enter for newline"
+                  aria-label="Message input"></textarea>
+
+        <div class="right-controls">
+            <button id="sendBtn" aria-label="Send message">Send ➤</button>
+        </div>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
